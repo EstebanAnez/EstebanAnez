@@ -1,8 +1,10 @@
-<p align="center"><img src="banner.png" alt="Esteban Añez Velarde: AI agents and data tools for finance"></p>
+<p align="center"><img src="banner.png" alt="Esteban Añez Velarde: stablecoin apps, AI agents and data tools for finance"></p>
 
 ## About me
 
-I'm an MBA/MSBA student at the **University of Kansas** with undergraduate degrees in Finance and Business Analytics. I build AI agents and data tools for finance, payments and analytics, and I like taking an idea from a blank repo to a working demo fast. Recent work includes an AI agent that pays for APIs on Solana, a stablecoin payment app on Arc and an equity research agent grounded in live market data.
+I'm an MBA/MSBA student at the **University of Kansas** with undergraduate degrees in Finance and Business Analytics. I grew up in Santa Cruz, Bolivia, where people buy dollars from strangers on WhatsApp to protect their savings, and that shapes what I build: stablecoin apps, AI agents and data tools that make money safer and decisions clearer. I like taking an idea from a blank repo to a working demo fast.
+
+Recent work: **Testigo**, a Solana Seeker app that catches fake dollars and short payments in person to person deals; **Agent Tip Jar**, an AI agent that pays for APIs on Solana; and **SafeSend**, confirmation of payee for stablecoin payouts.
 
 📍 Lawrence, KS · 🇧🇴 From Santa Cruz, Bolivia · 🗣️ Spanish, English, German · Open to summer 2027 internships
 
@@ -11,17 +13,19 @@ I'm an MBA/MSBA student at the **University of Kansas** with undergraduate degre
 🥇 **1st place**, Franklin Templeton Crypto Research Competition, Long under $250M track (UBC 2026, UT Austin): long thesis on Maple Finance (SYRUP), with $360M of vault flows rebuilt from raw onchain data and pitched live to judges  
 🏆 **Winner**, Solana Challenge at UBC 2026: [Agent Tip Jar](https://github.com/EstebanAnez/agent-tip-jar), an AI agent with its own wallet that pays for APIs and tips people onchain  
 🥇 **1st place**, KU AIO Analytics Competition · Midwest Blockathon · Kirkendall Ideation Challenge  
-🥉 **3rd place**, Techstars Startup Weekend KU (Nov 2026): [Know Your Car](https://github.com/bhumikaguptaa/KYC), checks mechanic quotes against typical prices on an interactive 3D car  
+🥉 **3rd place**, KU Blockchain Institute Accelerator capstone (Dec 2026): [SafeSend Payee Check](https://github.com/EstebanAnez/safesend)  
+🥉 **3rd place**, Techstars Startup Weekend KU: [Know Your Car](https://github.com/bhumikaguptaa/KYC), checks mechanic quotes against typical prices on an interactive 3D car  
 🏆 **Best Poster**, Manhattan University Business Analytics Competition
 
 ### Featured projects
 
 | Project | What it is | Built with |
 |---|---|---|
+| [**Testigo**](https://github.com/EstebanAnez/testigo) · [demo video](https://youtu.be/mo7wvjigmIk) · [APK](https://github.com/EstebanAnez/testigo/releases/latest) | A native Android app for the Solana Seeker that acts as a witness in person to person dollar deals. It checks an offer against a fair rate from live CoinGecko data, watches Solana for the payment, catches fake USDT and short payments, and anchors a receipt both sides sign. Built solo in four days for the Long Tail hackathon (CoinGecko × Superteam), Seeker track, with a signed release APK that runs on devnet. | React Native, Expo, Solana Kit, Seeker Connect, Mobile Wallet Adapter, Solana Pay, CoinGecko API, Hono, Vercel |
 | [**Agent Tip Jar**](https://github.com/EstebanAnez/agent-tip-jar) · [live](https://estebananez.github.io/agent-tip-jar/) | An AI agent with a Solana wallet. It pays for APIs over HTTP 402 (x402), tips people from plain English requests and leaves an onchain receipt with a memo for every payment. Won the Solana Challenge at UBC 2026. | TypeScript, Solana Kit, x402, Claude Code, Solana MCP |
-| [**Glassbox**](https://github.com/x20xCurtiZx21x/Glassbox) · [live](https://glassbox-bsan750.streamlit.app) | Machine learning toolbox that takes a spreadsheet to a decision you can defend: leakage and timing checks, four models compared with cross validation and tested once, explanations for any single prediction, and an action threshold set by what mistakes cost. Team final project for BSAN 750 at KU. | Python, scikit-learn, pandas, Streamlit, OpenAI API, pytest, GitHub Actions |
-| [**SafeSend**](https://github.com/EstebanAnez/safesend) · [live](https://safesend-one.vercel.app/business) | Confirmation of Payee for stablecoin payouts. Payees prove they control their wallet with a free signature, address changes need the old key, and every payout row is checked for lookalike addresses before anything is sent. Testnet prototype with 434 tests, browser accessibility checks and a frozen evaluation set. | Next.js, TypeScript, viem, wagmi, Base, EIP-712, Vitest, Playwright |
-| [**Snippet**](https://github.com/adityak8989/UBC_2026_Snippet) · [live](https://snippet-gamma.vercel.app) | Lets creators license short stream and podcast clips with one Face ID tap. USDC payments split to every creator in a single transaction on Arc. Built for the UBC 2026 hackathon at UT Austin. | Next.js, Solidity, Circle passkeys, QuickNode Streams, ElevenLabs, Supabase |
+| [**SafeSend**](https://github.com/EstebanAnez/safesend) · [live](https://safesend-one.vercel.app/business) | Confirmation of Payee for stablecoin payouts. Payees prove they control their wallet with a free signature, address changes need the old key, and every payout row is checked for lookalike addresses before anything is sent. Our KU Blockchain Institute Accelerator capstone (3rd place); I led the build and wrote most of the code. Testnet prototype with 434 tests, browser accessibility checks and a frozen evaluation set. | Next.js, TypeScript, viem, wagmi, Base, EIP-712, Vitest, Playwright |
+| [**Glassbox**](https://github.com/x20xCurtiZx21x/Glassbox) · [live](https://glassbox-bsan750.streamlit.app) | Machine learning toolbox that takes a spreadsheet to a decision you can defend: leakage and timing checks, four models compared with cross validation and tested once, explanations for any single prediction, and an action threshold set by what mistakes cost. Team final project for BSAN 750 at KU; I wrote the most commits on a team of four. | Python, scikit-learn, pandas, Streamlit, pytest, GitHub Actions |
+| [**Snippet**](https://snippet-gamma.vercel.app) | A marketplace to license short stream and podcast clips. One passkey tap, with no gas, pays every creator in the clip in USDC, split in a single transaction on Arc in about a second. Built for the UBC 2026 hackathon at UT Austin with Riya Kesavan and Aditya Kulkarni; I was the main builder (106 of 115 commits). | Solidity, Foundry, Next.js, Circle Modular Wallets, QuickNode Streams, ElevenLabs, Supabase |
 | [**Know Your Car**](https://github.com/bhumikaguptaa/KYC) · [live](https://kyc-hazel.vercel.app) | Helps young drivers check a mechanic's quote on an interactive 3D car. It flags lines above typical Honda Civic prices and shows which jobs they can do themselves. 3rd place at Techstars Startup Weekend KU. | Next.js, React Three Fiber, TypeScript, Vitest |
 | [**EquityIQ**](https://github.com/EstebanAnez/EquityIQ) · [live](https://equityiq.streamlit.app) | AI equity research agent that answers stock questions with live market data, news sentiment and analyst style reasoning. | Python, LangChain, OpenAI, FAISS, Streamlit |
 | [**Scout**](https://github.com/EstebanAnez/Scout) | AI business analyst that writes its own SQL over 540K retail transactions to answer revenue, expense and profit questions. | Python, LangChain, SQLite, FAISS |
@@ -29,11 +33,11 @@ I'm an MBA/MSBA student at the **University of Kansas** with undergraduate degre
 
 ### Toolkit
 
-**Code and data:** Python · SQL · R · TypeScript · pandas · scikit-learn  
-**AI:** LangChain · LangGraph · OpenAI API · FAISS · RAG  
-**Blockchain:** Solana · Solidity · USDC · x402  
+**Code and data:** Python · SQL · R · TypeScript · React Native · Next.js · pandas · scikit-learn  
+**AI:** LangChain · LangGraph · OpenAI API · FAISS · RAG · Claude Code  
+**Blockchain:** Solana · Solana Pay · Mobile Wallet Adapter · Solidity · viem · USDC · x402  
 **Analytics and finance:** Power BI · Tableau · Excel · Bloomberg Terminal · SAP S/4HANA
 
 ### Connect
 
-[Portfolio](https://estebananez.github.io/Esteban-Anez---Portfolio-Website/) · [LinkedIn](https://www.linkedin.com/in/esteban-anez) · estebana.velarde@gmail.com
+[Portfolio](https://estebananez.github.io/Esteban-Anez---Portfolio-Website/) · [LinkedIn](https://www.linkedin.com/in/esteban-anez) · [X](https://x.com/EstebanAnezV) · estebana.velarde@gmail.com
