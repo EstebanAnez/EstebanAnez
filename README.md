@@ -1,10 +1,10 @@
-<p align="center"><img src="banner.png" alt="Esteban Añez Velarde: stablecoin apps, AI agents and data tools for finance"></p>
+<p align="center"><img src="banner.png" alt="Esteban Añez Velarde: stablecoin apps, AI agents and data tools for finance and supply chain"></p>
 
 ## About me
 
-I'm an MBA/MSBA student at the **University of Kansas** with undergraduate degrees in Finance and Business Analytics. I grew up in Santa Cruz, Bolivia, where people buy dollars from strangers on WhatsApp to protect their savings, and that shapes what I build: stablecoin apps, AI agents and data tools that make money safer and decisions clearer. I like starting from a problem I've seen up close, building something people can try, and learning from what breaks.
+I'm an MBA/MSBA student at the **University of Kansas** with undergraduate degrees in Finance and Business Analytics. I grew up in Santa Cruz, Bolivia, where people buy dollars from strangers on WhatsApp to protect their savings, and that shapes what I build: stablecoin apps, AI agents and data tools that make money safer and decisions clearer. I study analytics with a minor in supply chain, so lately I've also been building AI that analysts can actually check. I like starting from a problem I've seen up close, building something people can try, and learning from what breaks.
 
-Recent work: **Testigo**, a Solana Seeker app that catches fake dollars and short payments in person to person deals; **Agent Tip Jar**, an AI agent that pays for APIs on Solana; and **SafeSend**, confirmation of payee for stablecoin payouts.
+Recent work: **Yupana**, an AI analyst for purchasing and supplier data that shows the rows and SQL behind every number; **Testigo**, a Solana Seeker app that catches fake dollars and short payments in person to person deals; **Agent Tip Jar**, an AI agent that pays for APIs on Solana; and **SafeSend**, confirmation of payee for stablecoin payouts.
 
 📍 Lawrence, KS · 🇧🇴 From Santa Cruz, Bolivia · 🗣️ Spanish, English, German · Open to summer 2027 internships
 
@@ -21,6 +21,7 @@ Recent work: **Testigo**, a Solana Seeker app that catches fake dollars and shor
 
 | Project | What it is | Built with |
 |---|---|---|
+| [**Yupana**](https://github.com/EstebanAnez/yupana) · [live](https://yupana.streamlit.app/?tour=1) | An AI analyst for purchasing and supplier data that checks the data before it answers. It catches duplicate suppliers and price errors in SAP style tables, traces which production orders are at risk and why, answers plain English questions with the rows and SQL behind every number, and hands off to a Google Sheet built on live formulas. With its metric definitions the same model went from 16% to 97% on a 31 question evaluation. Built for ForgeHacks (Dec 2026), with 1,089 tests. | Python, DuckDB, SQL, Streamlit, OpenAI API, sqlglot, Google Sheets API, Playwright, GitHub Actions |
 | [**Testigo**](https://github.com/EstebanAnez/testigo) · [demo video](https://youtu.be/mo7wvjigmIk) · [APK](https://github.com/EstebanAnez/testigo/releases/latest) | A native Android app for the Solana Seeker that acts as a witness in person to person dollar deals. It checks an offer against a fair rate from live CoinGecko data, watches Solana for the payment, catches fake USDT and short payments, and anchors a receipt both sides sign. Built in four days for the Long Tail hackathon (CoinGecko × Superteam), Seeker track, with a signed release APK that runs on devnet and 361 automated tests. | React Native, Expo, Solana Kit, Seeker Connect, Mobile Wallet Adapter, Solana Pay, CoinGecko API, Hono, Vercel |
 | [**Agent Tip Jar**](https://github.com/EstebanAnez/agent-tip-jar) · [live](https://estebananez.github.io/agent-tip-jar/) | An AI agent with a Solana wallet. It pays for APIs over HTTP 402 (x402), tips people from plain English requests and leaves an onchain receipt with a memo for every payment. Won the Solana Challenge at UBC 2026. | TypeScript, Solana Kit, x402, Claude Code, Solana MCP |
 | [**SafeSend**](https://github.com/EstebanAnez/safesend) · [live](https://safesend-one.vercel.app/business) | Confirmation of Payee for stablecoin payouts. Payees prove they control their wallet with a free signature, address changes need the old key, and every payout row is checked for lookalike addresses before anything is sent. Our KU Blockchain Institute Accelerator capstone (3rd place) with [Ameya](https://github.com/ameya-d5); I led the build. Testnet prototype with 434 tests, browser accessibility checks and a frozen evaluation set. | Next.js, TypeScript, viem, wagmi, Base, EIP-712, Vitest, Playwright |
@@ -34,10 +35,10 @@ Recent work: **Testigo**, a Solana Seeker app that catches fake dollars and shor
 
 ### Toolkit
 
-**Code and data:** Python · SQL · R · TypeScript · React Native · Next.js · pandas · scikit-learn  
+**Code and data:** Python · SQL · DuckDB · R · TypeScript · React Native · Next.js · pandas · scikit-learn · Streamlit  
 **AI:** LangChain · LangGraph · OpenAI API · FAISS · RAG · Claude Code  
 **Blockchain:** Solana · Solana Pay · Mobile Wallet Adapter · Solidity · viem · USDC · x402  
-**Analytics and finance:** Power BI · Tableau · Excel · Bloomberg Terminal · SAP S/4HANA
+**Analytics, supply chain and finance:** Power BI · Tableau · Excel · Google Sheets · SAP S/4HANA · Microsoft Dynamics AX · Bloomberg Terminal
 
 ### Connect
 
